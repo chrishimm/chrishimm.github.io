@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Christian Himawan's personal portfolio. Tax administration in Indonesia, workflow automation, data analysis and open-source contributions.">
+<title>Christian Himawan · Tax, data & software</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f7f1;color:#112b36;font:17px/1.6 system-ui,sans-serif}
+.wrap{width:min(1100px,88%);margin:auto}
+header,footer{background:#051927;color:#faf5df}
+nav,footer .wrap{display:flex;gap:1.4rem;align-items:center;padding:24px 0;flex-wrap:wrap}
+nav{border-bottom:1px solid #ffffff35}
+nav strong,footer strong{margin-right:auto}
+nav strong{font:italic 30px Georgia,serif}
+a{color:inherit;text-underline-offset:5px;text-decoration-color:#77ad9e}
+a:hover,a:focus-visible{color:#bd5427}
+header a:hover,footer a:hover,header a:focus-visible,footer a:focus-visible{color:#ffc497}
+nav a,footer a{font-size:15px}
+.intro{display:grid;grid-template-columns:1fr 21%;align-items:center;gap:6%;padding:clamp(44px,7vw,92px) 0 16px}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.1;margin:0;letter-spacing:-.04em}
+h1{font-size:clamp(44px,6.75vw,90px);margin:.2em 0}
+h2{font-size:clamp(34px,4vw,48px)}
+h3{font-size:26px;letter-spacing:-.02em;overflow-wrap:anywhere}
+small,time{font:600 13px/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:#186152}
+header small{color:#9bd7c6}
+.intro p{max-width:630px;color:#d0dfdf;font-size:clamp(17px,1.6vw,21px);margin-bottom:0}
+.portrait{width:100%;border-radius:50%;border:1px solid #96c3b8;aspect-ratio:1}
+.wave{display:block;width:100%;height:clamp(110px,14vw,240px);object-fit:cover;object-position:50% 66%;mask-image:linear-gradient(transparent,#000 28%)}
+section{display:grid;grid-template-columns:32% 1fr;gap:6%;padding:clamp(42px,6vw,86px) 0;border-bottom:1px solid #bccac2}
+section p{margin:0 0 1em}section p:last-child{margin:0}
+h2 small{display:block;margin-bottom:14px}
+article+article,.pr{border-top:1px solid #cbd5ce;margin-top:22px;padding-top:22px}
+article p{margin:8px 0 0;color:#38515b}
+.pr{display:grid;grid-template-columns:25% 1fr;gap:4%;text-decoration:none;padding-top:16px;margin-top:16px}
+.pr b{color:#145d52;text-decoration:underline;text-underline-offset:4px}
+.pr:hover b{color:inherit}
+footer .wrap{padding:44px 0}
+@media(max-width:750px){section{display:block}h2{margin-bottom:24px}.intro{display:flex;flex-direction:column-reverse;align-items:start;gap:22px}.portrait{width:105px}nav{gap:16px}.pr{display:block}.pr b{display:block;margin-bottom:6px}footer strong{width:100%}nav a{font-size:14px}body{font-size:16px}}
+</style>
+<header><div class="wrap">
+<nav aria-label="Main"><strong>CH</strong><a href="#work">Work</a><a href="#code">Open source</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<div class="intro"><div><small>Tax administration · Indonesia</small>
+<h1>Christian Himawan</h1>
+<p>I work with tax and financial data. When a task keeps coming back, I automate the steps I can check and spend more time on the exceptions.</p></div>
+<img class="portrait" src="portrait.png" width="400" alt="Christian Himawan"></div>
+</div><img class="wave" src="banner.png" alt=""></header>
+<main class="wrap">
+<section id="work"><h2><small>01 / Experience</small>Tax &amp; technology</h2>
+<div><p>I’m an Account Representative at KPP Pratama Tigaraksa, part of Indonesia’s Directorate General of Taxes. My work covers income tax, compliance, tax accounting and financial analysis.</p>
+<p>When I compare two sets of figures, I want to know which entries explain the difference. That question shapes my interest in software, data analytics and AI tools that let people trace results back to the source.</p>
+<article><time>April 2026 – Present</time><h3>Account Representative · Tigaraksa</h3></article>
+<article><time>December 2022 – April 2026</time><h3>Account Representative · Tahuna</h3></article>
+<article><time>2018 – 2022</time><h3>Tax Officer · Tahuna and Manado</h3><p>I joined the regional office in Manado in November 2020 after starting in Tahuna.</p></article>
+<article><time>2014 – 2017</time><h3>Politeknik Keuangan Negara STAN</h3></article></div></section>
+<section id="code"><h2><small>02 / Open source</small>Selected changes</h2><div>
+<p>By December 2026, six open-source projects had merged nine of my public pull requests. Each link below opens a change I contributed.</p>
+<a class="pr" href="https://github.com/usememos/memos/pull/6717"><b>Memos ↗</b>Enabled AI tag suggestions when editing existing notes.</a>
+<a class="pr" href="https://github.com/mermaid-js/mermaid/pull/9180"><b>Mermaid ↗</b>Improved diagram title placement by finding the position with the most space.</a>
+<a class="pr" href="https://github.com/geolens-io/geolens/pull/4624"><b>GeoLens ↗</b>Moved table installation into its own module for repeat uploads.</a>
+<a class="pr" href="https://github.com/py-pdf/pypdf/pull/4592"><b>pypdf ↗</b>Updated the PDF reader to reject nested object streams.</a>
+<a class="pr" href="https://github.com/h3js/srvx/pull/390"><b>srvx ↗</b>Added a test for closing connections at the shutdown deadline.</a>
+<a class="pr" href="https://github.com/unjs/unhead/pull/1177"><b>Unhead ↗</b>Fixed how the developer tools bridge serializes function-based tag content.</a>
+</div></section>
+<section id="projects"><h2><small>03 / In development</small>Personal projects</h2><div>
+<p>These four projects are in development. Their repositories are private.</p>
+<article><h3>CatatUang</h3><p>A household finance tracker built with Python. Log expenses in Telegram and review them in a self-hosted web app.</p></article>
+<article><h3>Universal-Table-Downloader</h3><p>A JavaScript tool for exporting long tables in batches, even when rows span several pages.</p></article>
+<article><h3>IDX-US-Crypto-Screener</h3><p>A Python pipeline that standardizes Indonesian and US stock data for momentum and mean-reversion screens.</p></article>
+<article><h3>Market-Sentiment</h3><p>A Python project for studying trading signals in Indonesian equities and commodity futures.</p></article>
+</div></section>
+<section><h2><small>04 / Security research</small>Bug bounty</h2><div><p>In 2026, I received three rewards for reports accepted through YesWeHack, one each in April, May and July. I keep the affected systems and report details confidential.</p></div></section>
+</main>
+<footer id="contact"><div class="wrap"><strong>Christian Himawan</strong><a href="https://www.linkedin.com/in/christian-himawan-a538ab122/">Contact me on LinkedIn ↗</a><a href="https://github.com/chrishimm">GitHub ↗</a></div></footer>
+</html>
